@@ -1,0 +1,58 @@
+<svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ug0" x1="-0.934594" y1="3.13847" x2="4.88688" y2="3.13847" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2C64EB"/>
+      <stop offset="0.5" stop-color="#00A875"/>
+      <stop offset="1" stop-color="#71B219"/>
+    </linearGradient>
+    <linearGradient id="ug1" x1="-0.934601" y1="3.13849" x2="4.88692" y2="3.13849" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2C64EB"/>
+      <stop offset="0.5" stop-color="#00A875"/>
+      <stop offset="1" stop-color="#71B219"/>
+    </linearGradient>
+    <linearGradient id="ug2" x1="-1.96249" y1="3.74322" x2="10.2616" y2="3.74322" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2C64EB"/>
+      <stop offset="0.5" stop-color="#00A875"/>
+      <stop offset="1" stop-color="#71B219"/>
+    </linearGradient>
+    <linearGradient id="ug3" x1="-1.46376" y1="2.79197" x2="7.65384" y2="2.79197" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2C64EB"/>
+      <stop offset="0.5" stop-color="#00A875"/>
+      <stop offset="1" stop-color="#71B219"/>
+    </linearGradient>
+    <linearGradient id="ug4" x1="-1.0947" y1="2.08801" x2="5.72407" y2="2.08801" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2C64EB"/>
+      <stop offset="0.5" stop-color="#00A875"/>
+      <stop offset="1" stop-color="#71B219"/>
+    </linearGradient>
+    <linearGradient id="ug5" x1="-1.0947" y1="2.08801" x2="5.72407" y2="2.08801" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2C64EB"/>
+      <stop offset="0.5" stop-color="#00A875"/>
+      <stop offset="1" stop-color="#71B219"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(13.9764, 10.0434)">
+    <path d="M1.2435 0H0C0.12675 0.347023 0.195997 0.721524 0.195997 1.11185V5.81157C0.195997 5.97431 0.16767 6.13052 0.116135 6.2758H2.17192C2.93986 6.2758 3.5646 5.65103 3.5646 4.88312V2.32109C3.56463 1.04126 2.52337 0 1.2435 0Z" fill="url(#ug0)"/>
+  </g>
+
+  <g transform="translate(1.4611, 10.0434)">
+    <path d="M3.36863 1.11185C3.36863 0.721492 3.43788 0.347022 3.56463 0H2.32112C1.04126 0 0 1.04125 0 2.32112V4.88315C0 5.65106 0.624735 6.27583 1.39267 6.27583H3.44849C3.39696 6.13049 3.36863 5.97431 3.36863 5.81157V1.11185Z" fill="url(#ug1)"/>
+  </g>
+
+  <g transform="translate(5.757, 8.835)">
+    <path d="M5.16394 0H2.32112C1.04126 0 0 1.04126 0 2.32112V7.02084C0 7.2772 0.207837 7.48507 0.464225 7.48507H7.02085C7.27723 7.48507 7.48507 7.27723 7.48507 7.02084V2.32112C7.48507 1.04126 6.44381 0 5.16394 0Z" fill="url(#ug2)"/>
+  </g>
+
+  <g transform="translate(6.7108, 2.6809)">
+    <path d="M2.79144 0C1.25223 0 0 1.25223 0 2.79147C0 3.83553 0.576246 4.74736 1.42725 5.2261C1.8309 5.45315 2.29625 5.58292 2.79144 5.58292C3.28663 5.58292 3.75199 5.45315 4.15563 5.2261C5.00667 4.74736 5.58288 3.83549 5.58288 2.79147C5.58288 1.25226 4.33065 0 2.79144 0Z" fill="url(#ug3)"/>
+  </g>
+
+  <g transform="translate(2.508, 5.282)">
+    <path d="M2.08763 0C0.93649 0 0 0.93649 0 2.08763C0 3.23877 0.93649 4.17526 2.08763 4.17526C2.37963 4.17526 2.65769 4.11478 2.91028 4.00605C3.34699 3.81803 3.70708 3.48521 3.9299 3.06831C4.08629 2.77571 4.17526 2.44191 4.17526 2.08763C4.17526 0.936521 3.23877 0 2.08763 0Z" fill="url(#ug4)"/>
+  </g>
+
+  <g transform="translate(12.312, 5.282)">
+    <path d="M2.08763 0C0.93649 0 0 0.93649 0 2.08763C0 2.44194 0.0889703 2.77574 0.245366 3.06831C0.468183 3.48524 0.828269 3.81806 1.26498 4.00605C1.51757 4.11478 1.79563 4.17526 2.08763 4.17526C3.23877 4.17526 4.17526 3.23877 4.17526 2.08763C4.17526 0.93649 3.23877 0 2.08763 0Z" fill="url(#ug5)"/>
+  </g>
+</svg>
